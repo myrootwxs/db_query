@@ -1,0 +1,20 @@
+# Embedded PostgreSQL data & binaries (scripts/dev_pg.py)
+backend/.pgdata/
+
+# Dev logs
+*.log
+backend/backend-dev.log
+frontend/vite-dev.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env
+.env
+.env.local
